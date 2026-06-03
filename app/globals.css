@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: #050b14;
+  color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.glass-panel {
+  @apply rounded-2xl border border-white/10 border-l-white/20 border-t-white/20 bg-slate-900/30 shadow-glass backdrop-blur-xl;
+}
